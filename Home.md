@@ -12,7 +12,7 @@ RxJava is a library for composing asynchronous and event-based programs by using
 
 Some knowledge of RxJava2 is needed in order to be able to use VanGogh. You can find more info here: https://github.com/ReactiveX/RxJava/wiki/How-To-Use-RxJava. There are a lot of resources for RxJava2 on the internet as well.
 
-## Simple API
+## API
 
 Here's a really simple example of the API just to demonstrate the verbosity of the things you can do:
 
