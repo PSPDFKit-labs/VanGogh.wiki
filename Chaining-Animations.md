@@ -41,4 +41,4 @@ sequentially(
     .subscribe();
 ```
 
-`AnimationSchedulers` are just used for syntactic sugar. You can always use default RxJava2 operators such as `Completable#mergeArray` and `Completable#concatArray` instead.
+`AnimationSchedulers` are just used for syntactic sugar. You can always use default RxJava2 operators such as `Completable#mergeArray()` and `Completable#concatArray()` instead.
