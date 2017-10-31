@@ -24,7 +24,7 @@ together(
     fadeIn(tv1, 500L),
     fadeIn(tv2),
     scale(progressBar, 1f, 1f))
-  .subscribe()
+  .subscribe();
 ```
 
 ![](https://github.com/PSPDFKit-labs/VanGogh/blob/master/art/wiki/img/anim3.gif)
