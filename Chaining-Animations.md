@@ -15,7 +15,8 @@ fadeIn(view1)
     .mergeWith(scale(view3, 0.5f))
     .subscribe();
 
-// Executes first two animations together, and then the last animation after that.
+// Executes first two animations together, 
+// and then the last animation after that.
 (fadeIn(view1).mergeWith(rotate(view2, 90f)))
     .andThen(scale(view3, 0.5f))
     .subscribe();
@@ -34,7 +35,8 @@ sequentially(fadeIn(view1), rotate(view2, 90f), scale(view3, 0.5f)).subscribe();
 // Executes all animations together.
 together(fadeIn(view1), rotate(view2, 90f), scale(view3, 0.5f)).subscribe();
 
-// Executes first two animations together, and then the last animation after that.
+// Executes first two animations together, 
+// and then the last animation after that.
 sequentially(
       together(fadeIn(view1), rotate(view2, 90f)),
       scale(view3, 0.5f))
@@ -42,3 +44,13 @@ sequentially(
 ```
 
 `AnimationSchedulers` are just used for syntactic sugar. You can always use default RxJava2 operators such as `Completable#mergeArray()` and `Completable#concatArray()` instead.
+
+## Repeating animations
+
+In order to repeat the animation, you can use `Completable#repeat()` operator:
+
+```java
+sequentially(fadeOut(view1), fadeIn(view1))
+    .repeat(3)
+    .subscribe();
+``` 
