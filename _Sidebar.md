@@ -2,7 +2,7 @@
 * [Base Classes](https://github.com/PSPDFKit-labs/VanGogh/wiki/Base-Classes)
 * [Running the Animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Running-the-Animations)
 * [Defining Custom Animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Defining-Custom-Animations)
-* [Pre-defined Animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Pre-defined-Animations)
+* [Predefined Animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Predefined-Animations)
 * [Chaining Animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Chaining-Animations)
 * [Limitations and Warnings](https://github.com/PSPDFKit-labs/VanGogh/wiki/Limitations-and-Warnings)
 * [Showcase](https://github.com/PSPDFKit-labs/VanGogh/wiki/Showcase)
