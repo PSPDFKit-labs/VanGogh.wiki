@@ -54,3 +54,5 @@ AnimationCompletable ac = AnimationBuilder.forView(someView)
     ...
     .buildCompletable();
 ```
+
+To see how to finally run animations, check the next section: [Running the animations]()
