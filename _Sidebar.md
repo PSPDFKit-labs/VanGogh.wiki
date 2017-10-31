@@ -4,3 +4,4 @@
 * [Defining Custom Animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Defining-Custom-Animations)
 * [Pre-defined Animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Pre-defined-Animations)
 * [Chaining Animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Chaining-Animations)
+* [Limitations and Warnings](https://github.com/PSPDFKit-labs/VanGogh/wiki/Limitations-and-Warnings)
