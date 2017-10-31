@@ -7,7 +7,7 @@ scale(fab, 1f)
    .subscribe();
 ```
 
-![]()
+![](https://github.com/PSPDFKit-labs/VanGogh/blob/master/art/wiki/img/anim1.gif)
 
 ```java
 scale(fab, 1f)
@@ -16,7 +16,7 @@ scale(fab, 1f)
     .subscribe();
 ```
 
-![]()
+![](https://github.com/PSPDFKit-labs/VanGogh/blob/master/art/wiki/img/anim2.gif)
 
 ```java
 together(
@@ -27,5 +27,5 @@ together(
   .subscribe()
 ```
 
-![]()
+![](https://github.com/PSPDFKit-labs/VanGogh/blob/master/art/wiki/img/anim3.gif)
 
