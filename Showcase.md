@@ -1,4 +1,4 @@
-Here's a quick showcase of how you can control animation flow in a very simple manner:
+Here's a quick showcase of how you can control the animation flow with VanGogh APIs:
 
 ```java
 scale(fab, 1f)
