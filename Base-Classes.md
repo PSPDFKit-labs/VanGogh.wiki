@@ -55,4 +55,4 @@ AnimationCompletable ac = AnimationBuilder.forView(someView)
     .buildCompletable();
 ```
 
-To see how to finally run animations, check the next section: [Running the animations]()
+To see how to finally run animations, check the next section: [Running the animations](https://github.com/PSPDFKit-labs/VanGogh/wiki/Running-the-animations)
