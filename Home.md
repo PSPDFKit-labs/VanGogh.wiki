@@ -24,4 +24,4 @@ fadeIn(view1)
   .subscribe();
 ```
 
-The animation that will execute needs to explanation, since the sample code is really verbose. This is just a tip of the iceberg. For more documentation check API section of this wiki.
+The animation that will execute needs no explanation, since the sample code is really verbose. This is just a tip of the iceberg. For more documentation check API section of this wiki.
