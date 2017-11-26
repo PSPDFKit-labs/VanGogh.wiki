@@ -16,12 +16,12 @@ fadeOut(view2, 300L, new LinearInterpolator()).subscribe();
 
 ### Default values
 
-By default (if not defined otherwise) predefined animations will be executed with duration of 1 second and by using the `AccelerateDecelerate` interpolator. All of the methods also allow you to specify those two values by yourself as well.
+By default (if not defined otherwise) predefined animations will be executed with duration the same as if you would define them in Android platform (300ms for phones) and by using the `AccelerateDecelerate` interpolator. All of the methods also allow you to specify those two values by yourself as well.
 
 ### Quickly and slowly
 
 If you look into the classes with predefined methods, you'll notice there are variations of methods having `Quickly` or `Slowly` in their names, such as `fadeInQuickly()`, `fadeOutSlowly()`, etc.
 
-* Default duration for methods with `Slowly` in the name is 1500ms (1.5 seconds).
+* Default duration for methods with `Slowly` in the name is 3 times the default value.
 
-* Default duration for methods with `Quickly` in the name is 300ms (0.3 seconds).
+* Default duration for methods with `Quickly` in the name is 60% of the default value.
