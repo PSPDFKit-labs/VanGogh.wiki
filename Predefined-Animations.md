@@ -5,7 +5,7 @@ Predefined animations can be found in various classes inside the `com.pspdfkit.v
 For example, if you use `FadeAnimations` class you can control fade animations on your views straight away:
 
 ```java
-import static com.pspdfkit.vangogh.FadeAnimations.*;
+import static com.pspdfkit.labs.vangogh.FadeAnimations.*;
 
 // Fades in view1.
 fadeIn(view1).subscribe();
