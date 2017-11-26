@@ -27,7 +27,7 @@ fadeIn(view1)
 `AnimationSchedulers` class provides methods for scheduling animations by giving you a simple syntax. Previous code sample becomes:
 
 ```java
-import static com.pspdfkit.vangogh.AnimationSchedulers.*;
+import static com.pspdfkit.labs.vangogh.AnimationSchedulers.*;
 
 // Executes all animations one after another.
 sequentially(fadeIn(view1), rotate(view2, 90f), scale(view3, 0.5f)).subscribe();
