@@ -1,4 +1,4 @@
-Welcome to VanGogh library wiki page. This wiki contains necessary documentation for you to get started, as well as some more advanced things you might want to do and ones you're possibly not aware of. Also, the documentation will be expanded as the time goes on.
+Welcome to the VanGogh library wiki page. This wiki contains necessary documentation for you to get started, as well as some more advanced things you might want to do and ones you're maybe not aware of. Also, the documentation will be expanded as the time goes on.
 
 ## Introduction
 
@@ -10,7 +10,7 @@ Keep in mind that more and more animations will be added in the near future, but
 
 RxJava is a library for composing asynchronous and event-based programs by using observable sequences. When used with animations, it eliminates the nesting of animation event listeners and gives you nice APIs for composing animations and controlling animation logic.
 
-Some knowledge of RxJava2 is needed in order to be able to use VanGogh. You can find more info here: https://github.com/ReactiveX/RxJava/wiki/How-To-Use-RxJava. There are a lot of resources for RxJava2 on the internet as well.
+Some knowledge of RxJava2 is needed in order to be able to use VanGogh. You can find more info here: https://github.com/ReactiveX/RxJava/wiki/How-To-Use-RxJava. There are a lot of resources for RxJava2 online as well.
 
 ## API
 
@@ -19,8 +19,7 @@ Here's a really simple example of the API just to demonstrate the verbosity of t
 ```java
 fadeIn(view1)
   .andThen(fadeIn(view2))
-  .andThen(
-    together(fadeOut(view3), fadeOut(view4)))
+  .andThen(together(fadeOut(view3), fadeOut(view4)))
   .subscribe();
 ```
 
